@@ -1,4 +1,4 @@
-name: first-action
+name: multiline-action
 on: workflow_dispatch
 jobs:
   first-job:
